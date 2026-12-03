@@ -8,7 +8,7 @@
     <details>
       <summary>  ࣪   ࣪ʚïɞ </summary>
       a bit about me.<br><br>
-      genō/church ,, he/it/they<br>vry socially anxious ,, fearful-avoidant
+      genō/church ,, he/it/they<br>sociophobic ,, fearful-avoidant
       <br><br>
 hyperfixated on Fortnite!!! <br> - Fallout, Invincible, Call of Duty, Backrooms, Markiplier, meteorology, etc.
     </details>
