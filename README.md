@@ -8,8 +8,8 @@
     <details>
       <summary>  ࣪   ࣪ʚïɞ </summary>
       a bit about me.<br><br>
-      genō/church ,, he/it/they<br>sociophobic ,, fearful-avoidant
+      genō/vis ,, he/it/they<br>sociophobic ,, fearful-avoidant
       <br><br>
-hyperfixated on Fortnite!!! <br> - Fallout, Invincible, Call of Duty, Backrooms, Markiplier, meteorology, etc.
+hyperfixated on Fortnite!!! <br> - Fallout, Invincible, Call of Duty, Backrooms, Markiplier, meteorology, etc.<br><br> i block anyone -16 usually by default.
     </details>
 </div>
